@@ -1,0 +1,2 @@
+# Controle de Dois LEDs
+Nesta atividade, foi desenvolvido um circuito para controlar dois LEDs utilizando um botão. A cada vez que o botão é pressionado, o sistema muda de estado, alternando entre diferentes combinações de acendimento e apagamento dos LEDs. Após completar a sequência, o sistema retorna ao estado inicial e começa o ciclo novamente.
